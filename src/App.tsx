@@ -1,6 +1,7 @@
 import { Route, Routes } from 'react-router';
 import RootLayout from './layouts/RootLayout';
 import HomePage from './pages/HomePage';
+import MarvelUniversePage from './pages/MarvelUniversePage';
 
 function PlaceholderPage({ title }: { title: string }) {
   return (
@@ -22,7 +23,9 @@ export default function App() {
 
         <Route path="/universes" element={<PlaceholderPage title="Universes" />} />
 
-        <Route path="/universes/:universeSlug" element={<PlaceholderPage title="Universe Dashboard" />} />
+        <Route path="/universes/marvel" element={<MarvelUniversePage />} />
+
+        <Route path="/universes/:universeSlug" element={<PlaceholderPage title="Universe Coming Soon" />} />
 
         <Route path="/characters" element={<PlaceholderPage title="Characters" />} />
 

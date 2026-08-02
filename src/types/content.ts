@@ -29,3 +29,36 @@ export type FeaturedJourney = {
   storyCount: number;
   backgroundClass: string;
 };
+
+export type UniverseCategory = {
+  id: string;
+  name: string;
+  slug: string;
+  description: string;
+  backgroundClass: string;
+};
+
+export type EventPreview = {
+  id: string;
+  title: string;
+  slug: string;
+  year: number;
+  description: string;
+  issueCount: number;
+  importance: 'essential' | 'recommended' | 'optional';
+  backgroundClass: string;
+};
+
+export type UniverseDashboard = {
+  id: string;
+  name: string;
+  slug: string;
+  tagline: string;
+  description: string;
+  heroBackgroundClass: string;
+  roadmapTitle: string;
+  roadmapSlug: string;
+  roadmapDescription: string;
+  roadmapPhaseCount: number;
+  roadmapStoryCount: number;
+};
